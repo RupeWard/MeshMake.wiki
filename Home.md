@@ -3,9 +3,12 @@
 ## Refactor
 
 * Consistency of naming
+* namespace to class?
 * Extract MeshDef
  * Save/Load
  * Static/active
+
+## Algorithm
 
 
 ## Bugs
